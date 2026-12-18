@@ -36,6 +36,7 @@ data class ToolboxItem(
 @Composable
 fun ToolboxScreen(
     onBack: () -> Unit,
+    onCineKitClick: () -> Unit,
     onLutCreatorClick: () -> Unit,
     onLutSynthesisClick: () -> Unit,
     onColorWalkClick: () -> Unit,
@@ -44,6 +45,12 @@ fun ToolboxScreen(
     modifier: Modifier = Modifier
 ) {
     val items = listOf(
+        ToolboxItem(
+            titleRes = R.string.cine_kit_card_title,
+            descriptionRes = R.string.cine_kit_card_desc,
+            icon = AppIcons.Timer,
+            onClick = onCineKitClick
+        ),
         ToolboxItem(
             titleRes = R.string.lut_creator_title,
             descriptionRes = R.string.lut_creator_desc,

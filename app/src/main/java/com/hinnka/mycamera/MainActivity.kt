@@ -77,6 +77,7 @@ import com.hinnka.mycamera.lut.creator.LutCreatorViewModel
 import com.hinnka.mycamera.screencapture.ScreenCaptureRenderConfigStore
 import com.hinnka.mycamera.ui.camera.CameraScreen
 import com.hinnka.mycamera.data.FilmData
+import com.hinnka.mycamera.ui.camera.CineKitScreen
 import com.hinnka.mycamera.ui.camera.ColorWalkScreen
 import com.hinnka.mycamera.ui.camera.FilmDetailScreen
 import com.hinnka.mycamera.ui.camera.FilmLibraryScreen
@@ -125,6 +126,7 @@ object Routes {
     const val LUT_CREATOR = "lut_creator"
     const val LUT_SYNTHESIS = "lut_synthesis"
     const val TOOLBOX = "toolbox"
+    const val CINE_KIT = "cine_kit"
     const val PUZZLE = "puzzle"
     const val PRESET_EDITOR = "preset_editor?presetId={presetId}"
     const val PRESET_MANAGEMENT = "preset_management"
@@ -1025,11 +1027,18 @@ fun NavigationHost(
             composable(Routes.TOOLBOX) {
                 ToolboxScreen(
                     onBack = { navController.popBackStack() },
+                    onCineKitClick = { navController.navigate(Routes.CINE_KIT) },
                     onLutCreatorClick = { navController.navigate(Routes.LUT_CREATOR) },
                     onLutSynthesisClick = { navController.navigate(Routes.LUT_SYNTHESIS) },
                     onColorWalkClick = { navController.navigate(Routes.COLOR_WALK) },
                     onFilmLibraryClick = { navController.navigate(Routes.FILM_LIBRARY) },
                     onPuzzleClick = { navController.navigate(Routes.PUZZLE) }
+                )
+            }
+
+            composable(Routes.CINE_KIT) {
+                CineKitScreen(
+                    onBack = { navController.popBackStack() }
                 )
             }
 

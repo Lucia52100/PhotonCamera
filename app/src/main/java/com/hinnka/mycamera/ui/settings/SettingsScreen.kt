@@ -3209,7 +3209,7 @@ fun SettingsScreen(
                             )
                         }
 
-                        if (!isGoogleFlavor) {
+                        if (AppUpdateManager.isUpstreamUpdateChannelAvailable) {
                             HorizontalDivider(
                                 color = Color.White.copy(alpha = 0.1f),
                                 modifier = Modifier.padding(vertical = 8.dp)

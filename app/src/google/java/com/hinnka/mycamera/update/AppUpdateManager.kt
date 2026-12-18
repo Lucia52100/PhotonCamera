@@ -11,7 +11,10 @@ data class AppUpdateRelease(
     val fileName: String
 )
 
+/** Google builds only receive updates through their store, never the vendor endpoint. */
 object AppUpdateManager {
+    const val isUpstreamUpdateChannelAvailable: Boolean = false
+
     val readyApk: StateFlow<File?> = MutableStateFlow(null)
 
     suspend fun checkForUpdate(currentVersion: String = ""): AppUpdateRelease? = null
@@ -19,7 +22,7 @@ object AppUpdateManager {
     fun startSilentUpdate(context: Context) = Unit
 
     suspend fun downloadApk(context: Context, release: AppUpdateRelease): File {
-        throw UnsupportedOperationException("App updates are disabled for the Google flavor.")
+        error("In-app APK downloads are disabled in this build.")
     }
 
     fun consumeReadyApk(apkFile: File?) = Unit

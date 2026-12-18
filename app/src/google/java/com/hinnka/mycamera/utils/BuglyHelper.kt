@@ -3,19 +3,13 @@ package com.hinnka.mycamera.utils
 import android.content.Context
 
 object BuglyHelper {
-    fun init(context: Context) {
-        // No-op for google flavor
-    }
+    fun init(context: Context) = Unit
 
-    fun setUserScene(context: Context, scene: Int) {
-    }
+    fun setUserScene(context: Context, scene: Int) = Unit
 
-    fun putUserData(context: Context, key: String, value: String) {
-    }
+    fun putUserData(context: Context, key: String, value: String) = Unit
 
-    fun log(tag: String, msg: String, throwable: Throwable? = null) {
-    }
+    fun log(tag: String, msg: String, throwable: Throwable? = null) = Unit
 
-    fun error(throwable: Throwable) {
-    }
+    fun error(throwable: Throwable) = Unit
 }

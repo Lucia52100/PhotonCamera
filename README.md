@@ -6,6 +6,15 @@
 
 Photon Camera is an open-source Android camera application focused on static photography, designed to simulate the handling and image quality of modern mirrorless digital cameras.
 
+## 社区摄影增强版 · Community Photography Edition
+
+This branch (`feat/cinematic-photographer-workflow`, community version `1.30.0`) adds **Cine Kit**, an in-toolbox companion for cinematic shutter angles, ND filtration and depth-of-field planning, with Simplified Chinese and English UI. It complements the existing upstream LUT and Deep Color editing tools rather than duplicating them.
+
+Community builds keep crash diagnostics on-device (no Bugly SDK) and do not use the vendor's background update service; release builds are distributed through GitHub Releases.
+
+- [Cine Kit 功能、公式与验证边界](./docs/cine-kit.zh-CN.md)
+- [社区版构建、签名与验证说明](./docs/community-build.zh-CN.md)
+
 ## 🌟 Key Features
 
 ### 1. Advanced LUT Support
